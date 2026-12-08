@@ -1,15 +1,18 @@
 # Assets
 
-Personal static assets repository for technical articles (Zenn, Qiita, etc.), VS Code extensions, and open-source projects.
+Personal static assets repository for technical articles (Zenn, Qiita, etc.), VS Code extensions, web apps, and open-source projects.
 
 ---
 
 ## Directory Structure
 
-```text
 .
 ├── vscode-extensions/     # Assets for VS Code Extension READMEs
 │   └── <extension-name>/
+│       ├── demo.gif
+│       └── screenshot.png
+├── web-apps/              # Assets for Web App READMEs
+│   └── <app-name>/
 │       ├── demo.gif
 │       └── screenshot.png
 ├── articles/              # Assets for technical articles (Zenn, Qiita, etc.)
